@@ -12,9 +12,9 @@
     "review": "tsx --conditions=@local-ai/source --env-file-if-exists=../../.env src/review.ts"
   },
   "dependencies": {
-    "@fastify/cookie": "^11.1.5",
-    "@fastify/cors": "^11.4.1",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/rate-limit": "^11.3.0",
     "@local-ai/agent": "0.0.0",
     "@local-ai/contract": "0.0.0",
     "@local-ai/core": "0.0.0",
@@ -22,7 +22,7 @@
     "@local-ai/providers": "0.0.0",
     "@local-ai/storage": "0.0.0",
     "@local-ai/tools": "0.0.0",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "pino": "^10.4.0",
     "zod": "^4.6.7"
   },
